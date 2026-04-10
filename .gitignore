@@ -1,0 +1,13 @@
+# Local environment
+mentor_env/
+__pycache__/
+.vscode/
+
+# The heavy stuff - NEVER commit these
+data/raw/
+data/processed/
+models/checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
